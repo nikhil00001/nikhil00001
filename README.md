@@ -57,7 +57,7 @@ An AI-powered platform for real-time, voice-based mock interviews with personali
 ---
 
 ### 🪄 Invisibility Cloak (Harry Potter Style)
-[GitHub](https://github.com/nikhil00001/Invisibility-Cloak-Harry-Potter-)  
+[GitHub](https://github.com/nikhil00001/Invisibility-Cloak)  
 A fun computer vision project using OpenCV that creates a real-life invisibility effect on camera through color detection and background subtraction.
 **Tech Stack:** Python, OpenCV, NumPy
 
